@@ -1,0 +1,6 @@
+{
+  "name": "Wali Kelas VII 9",
+  "description": "Aplikasi Administrasi Wali Kelas VII 9 SMP: dashboard kehadiran, data siswa & struktur kelas, absensi harian, jadwal pelajaran & piket, kas kelas, catatan BK & prestasi, jurnal kerja, serta cetak/PDF & export data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

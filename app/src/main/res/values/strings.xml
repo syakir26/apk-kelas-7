@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wali Kelas VII 9</string>
+    <string name="school_subtitle">SMP Negeri 1 • Tahun Ajaran 2026/2027</string>
+    <string name="toast_saved">Data berhasil disimpan</string>
+    <string name="toast_deleted">Data berhasil dihapus</string>
+    <string name="toast_reset">Data dikembalikan ke data contoh VII 9</string>
+    <string name="toast_cleared">Seluruh data berhasil dikosongkan</string>
+    <string name="toast_copied">Ringkasan laporan disalin untuk WhatsApp</string>
+    <string name="action_add">Tambah</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Ubah</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_print">Cetak / PDF</string>
+    <string name="action_share_wa">Salin Ringkasan WA</string>
+    <string name="nav_dashboard">Beranda</string>
+    <string name="nav_students">Siswa</string>
+    <string name="nav_attendance">Absensi</string>
+    <string name="nav_schedule">Jadwal</string>
+    <string name="nav_cash">Kas Kelas</string>
+    <string name="nav_notes">Catatan BK</string>
+    <string name="nav_journal">Jurnal</string>
+    <string name="nav_reports">Cetak &amp; Data</string>
+</resources>
